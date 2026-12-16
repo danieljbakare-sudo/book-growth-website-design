@@ -3,12 +3,11 @@ import { BookHeart, Clapperboard, Feather, Megaphone, Rocket, Smartphone, Store 
 
 export const CONTACT_EMAIL = 'hello@lindabookgrowth.bond'
 
-/**
- * Social links are intentionally empty until the business supplies real URLs.
- * Set a URL string here and every placeholder on the site becomes a live link.
- */
+export const WHATSAPP_DISPLAY = '+44 7473 908482'
+
+/** A network set to null is hidden across the site until a real URL is supplied. */
 export const SOCIAL_LINKS: { whatsapp: string | null; facebook: string | null } = {
-  whatsapp: null,
+  whatsapp: 'https://wa.me/447473908482',
   facebook: null,
 }
 

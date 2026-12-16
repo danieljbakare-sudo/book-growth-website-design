@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import { Mail } from 'lucide-react'
-import { CONTACT_EMAIL } from '@/lib/site'
+import { CONTACT_EMAIL, SOCIAL_LINKS } from '@/lib/site'
 import { EnquiryForm } from '@/components/enquiry-form'
 import { SocialLink } from '@/components/social-link'
 import { CtaBand, PageHero } from '@/components/sections'
@@ -44,10 +44,12 @@ export default function ContactPage() {
                 <span className="eyebrow text-mauve">WhatsApp</span>
                 <SocialLink network="whatsapp" className="text-foreground/80" />
               </li>
-              <li className="flex flex-col gap-1">
-                <span className="eyebrow text-mauve">Facebook</span>
-                <SocialLink network="facebook" className="text-foreground/80" />
-              </li>
+              {SOCIAL_LINKS.facebook && (
+                <li className="flex flex-col gap-1">
+                  <span className="eyebrow text-mauve">Facebook</span>
+                  <SocialLink network="facebook" className="text-foreground/80" />
+                </li>
+              )}
             </ul>
           </div>
 

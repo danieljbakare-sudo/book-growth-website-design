@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { Mail } from 'lucide-react'
-import { CONTACT_EMAIL, NAV_LINKS, SERVICES } from '@/lib/site'
+import { CONTACT_EMAIL, NAV_LINKS, SERVICES, SOCIAL_LINKS } from '@/lib/site'
 import { Wordmark } from '@/components/wordmark'
 import { SocialLink } from '@/components/social-link'
 
@@ -55,9 +55,11 @@ export function SiteFooter() {
             <li>
               <SocialLink network="whatsapp" />
             </li>
-            <li>
-              <SocialLink network="facebook" />
-            </li>
+            {SOCIAL_LINKS.facebook && (
+              <li>
+                <SocialLink network="facebook" />
+              </li>
+            )}
           </ul>
         </div>
       </div>
